@@ -1,0 +1,19 @@
+# Gemini 分流规则（合并版）
+# 来源：kelee Gemini.lsr 原 13 条 + 2026-12-25 补 3 条（AI Studio 与 Gemini App 后台）
+# 用法：Loon 远程规则订阅本文件，策略选 Gemini 策略组
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,makersuite.google.com
+DOMAIN,ai.google.dev
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,apis.google.com
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,generativeai.google
+DOMAIN-KEYWORD,colab
+DOMAIN-KEYWORD,developerprofiles
+DOMAIN-KEYWORD,generativelanguage
+DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,signaler-pa.googleapis.com
