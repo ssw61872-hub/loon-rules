@@ -1,0 +1,12 @@
+# Emby 挂梯规则（原 Gist「emby挂梯」迁移，2026-12-27）
+# Loon 远程规则订阅本文件，策略选香港策略组；Clash rule-provider 同样可用
+DOMAIN,embycc.wybcs.work
+DOMAIN,liminalpro.liminalnet.us
+DOMAIN,xueshan.liminalnet.com
+DOMAIN,mygo3.agagag.eu.org
+DOMAIN,ca.montahd.com
+DOMAIN,us.montahd.com
+DOMAIN,emby.nonx.eu.cc
+DOMAIN,usedeg.chapanda.site
+DOMAIN,deedeg.chapanda.site
+DOMAIN,emby.aurx.top
