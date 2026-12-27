@@ -1,4 +1,0 @@
-# LinuxDo 分流规则（2026-12-27）
-# 主站（含 connect.linux.do 登录）与静态资源；Loon 订阅策略建议选 JP（L站对部分机场香港节点不友好，日本节点更稳）
-DOMAIN-SUFFIX,linux.do
-DOMAIN-SUFFIX,ldstatic.com
