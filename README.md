@@ -25,11 +25,3 @@ Emby 挂梯规则（2026-12-27 自 Gist「emby挂梯」迁移）。订阅策略�
 ```
 https://cdn.jsdelivr.net/gh/ssw61872-hub/loon-rules@main/EmbyProxy.lsr
 ```
-
-## LinuxDo.lsr
-
-LinuxDo 分流（主站 + ldstatic 静态资源）。订阅策略建议选 JP。
-
-```
-https://cdn.jsdelivr.net/gh/ssw61872-hub/loon-rules@main/LinuxDo.lsr
-```
